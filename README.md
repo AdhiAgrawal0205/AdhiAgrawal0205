@@ -1,38 +1,53 @@
 # Hi, I'm Adhi Agrawal 👋
 
-🎓 **Mechanical Engineering @ IIT Bhilai '29**
-🐍 **Python | Machine Learning | GenAI**
+### 🎓 Mechanical Engineering @ IIT Bhilai '29
 
-I'm a Second-year engineering student exploring the intersection of **Artificial intelligence , Machine Learning, Generative AI**.
+### 🐍 Python • Machine Learning • GenAI
 
-I enjoy learning by building projects and experimenting with new technologies.
+I'm a Second-year engineering student exploring **Artificial Intelligence , Machine Learning and Generative AI**.
+
+I enjoy learning by building projects, experimenting with new technologies, and turning ideas into practical applications.
+
+---
 
 ## 🚀 What I'm Working On
 
 * 🤖 Building projects with **Machine Learning & GenAI**
-* 📚 Developed an **AI Study Assistant** to make learning more personalized
-* 🧠 Exploring **NLP, LLMs, RAG and AI Agents**
+* 📚 Developed an **AI Study Assistant**
+* 🧠 Exploring **NLP, LLMs, RAG & AI Agents**
 * 💻 Improving my **Python & problem-solving skills**
+
+---
 
 ## 🛠️ Tech Stack
 
-**Languages**
+### Languages
 
-Python • C++ 
+<p>
+  <img src="https://skillicons.dev/icons?i=python,cpp" />
+</p>
 
-**Machine Learning & Data**
+### Machine Learning & Data
 
-NumPy • Pandas • Matplotlib • Scikit-learn
+<p>
+  <img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn" />
+</p>
 
-**GenAI**
+### GenAI
 
-LLMs • RAG • LangChain • NLP
+<p>
+  <img src="https://skillicons.dev/icons?i=langchain" />
+</p>
 
-**Tools**
+### Tools
 
-Git • GitHub • Jupyter Notebook • VS Code
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter" />
+</p>
 
-## 📌 Featured Projects
+---
+
+## 📌 Featured Project
 
 ### 🤖 AI Study Assistant
 
@@ -40,29 +55,42 @@ An ML + GenAI based study assistant designed to help students understand their w
 
 **Tech:** Python • Machine Learning • GenAI • LangChain • RAG
 
-### 📈 Machine Learning Projects
+---
 
-A collection of ML projects exploring real-world datasets, prediction, data analysis and model building.
+## 📊 GitHub Stats
 
-* 🚗 Car Price Prediction
-* 📊 Sales Prediction
-* 📉 Unemployment Analysis
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=AdhiAgrawal0205&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AdhiAgrawal0205&theme=tokyonight&hide_border=true" height="170"/>
+</p>
 
-## 📊 GitHub Activity
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AdhiAgrawal0205&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
+</p>
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AdhiAgrawal0205\&show_icons=true\&theme=tokyonight\&hide_border=true)
+---
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AdhiAgrawal0205\&layout=compact\&theme=tokyonight\&hide_border=true)
+## 📈 My GitHub Activity
+
+![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=AdhiAgrawal0205\&theme=tokyo-night\&hide_border=true)
+
+---
 
 ## 🎯 Current Goal
 
 > **Learn → Build → Improve → Repeat**
 
-I'm currently focused on strengthening my foundations in **Machine Learning and GenAI** while building projects that solve practical problems.
+Currently focused on strengthening my foundations in **Machine Learning and GenAI** while building projects that solve practical problems.
+
+---
 
 ## 🤝 Let's Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)](https://www.linkedin.com/in/adhi-agrawal-7b8359388/)
+<p>
+  <a href="https://www.linkedin.com/in/adhi-agrawal-7b8359388/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+</p>
 
 ---
 
