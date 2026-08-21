@@ -3,14 +3,14 @@
 🎓 **Mechanical Engineering @ IIT Bhilai '29**
 🐍 **Python | Machine Learning | GenAI**
 
-I'm a first-year engineering student exploring the intersection of **Machine Learning, Generative AI, and software development**.
+I'm a Second-year engineering student exploring the intersection of **Artificial intelligence , Machine Learning, Generative AI**.
 
 I enjoy learning by building projects and experimenting with new technologies.
 
 ## 🚀 What I'm Working On
 
 * 🤖 Building projects with **Machine Learning & GenAI**
-* 📚 Developing an **AI Study Assistant** to make learning more personalized
+* 📚 Developed an **AI Study Assistant** to make learning more personalized
 * 🧠 Exploring **NLP, LLMs, RAG and AI Agents**
 * 💻 Improving my **Python & problem-solving skills**
 
