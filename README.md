@@ -1,6 +1,6 @@
 # Hi, I'm Adhi Agrawal 👋
 
-### 🎓 Mechanical Engineering @ IIT Bhilai '29
+### 🎓 IIT Bhilai '29
 
 ### 🐍 Python  • Artificial Intelligence • Machine Learning • GenAI
 
