@@ -23,7 +23,7 @@ I enjoy learning by building projects, experimenting with new technologies, and 
 
 **Languages:** Python 
 
-**Data Science & ML:** NumPy • Pandas • Matplotlib • Scikit-learn
+**Data Science & ML:** NumPy • Pandas • Matplotlib • Scikit-learn • Machine Learning
 
 **GenAI & NLP:** LLMs • RAG • LangChain • NLP • AI Agents
 
