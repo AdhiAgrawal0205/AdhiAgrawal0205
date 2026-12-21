@@ -21,7 +21,7 @@ I enjoy learning by building projects, experimenting with new technologies, and 
 
 ## 🛠️ Tech Stack
 
-**Languages:** Python • C++
+**Languages:** Python 
 
 **Data Science & ML:** NumPy • Pandas • Matplotlib • Scikit-learn
 
