@@ -33,7 +33,7 @@ I enjoy learning by building projects, experimenting with new technologies, and 
 
 ## 🧩 Competitive Programming
 
-**Codeforces:** [Pupil 🟣]
+**Codeforces:** [Specialist🟣]
 
 **Focus:** Problem Solving • Algorithms • Data Structures 
 
